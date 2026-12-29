@@ -56,7 +56,7 @@ int main(int argc, char *argv[])
 void show_intro()
 {
  putchar('\n');
- puts("Desexonix 1.8.7");
+ puts("Desexonix 1.8.8");
  puts("Sexonix image extractor by Popov Evgeniy Alekseyevich,2020-2026 years");
  puts("This program is distributed under the GNU GENERAL PUBLIC LICENSE (version 2 or later) terms");
 }
@@ -223,7 +223,7 @@ size_t get_name_without_extension_length(const char *source)
  for (index=length;index>0;--index)
  {
   position=index-1;
-  if (source[position]==DIRECTORY_SEPARATOR)
+  if ((source[position]==DIRECTORY_SEPARATOR)||(source[position]==UNIX_DIRECTORY_SEPARATOR))
   {
    break;
   }
@@ -233,8 +233,12 @@ size_t get_name_without_extension_length(const char *source)
    {
     if ((source[position-1]!=DIRECTORY_SEPARATOR) && (source[position-1]!='.'))
     {
-     length=position;
-     break;
+     if (source[position-1]!=UNIX_DIRECTORY_SEPARATOR)
+     {
+      length=position;
+      break;
+     }
+
     }
 
    }
