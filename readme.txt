@@ -2,7 +2,7 @@
 
                  Sexonix image extractor by Popov Evgeniy Alekseyevich
 
-                             Version 1.8.8
+                             Version 1.8.9
 
 The program description.
 
@@ -139,3 +139,4 @@ Version history.
 1.8.6: The file processing has been improved.
 1.8.7: The small changes.
 1.8.8: The path processing has been improved.
+1.8.9: The small changes.

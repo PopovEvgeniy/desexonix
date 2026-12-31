@@ -37,7 +37,7 @@ int main(int argc, char *argv[])
  switch (argc)
  {
   case 1:
-  show_message("You must give a target file name as the command-line argument!");
+  show_error("You must give a target file name as the command-line argument!");
   exit(COMMAND_LINE_ARGUMENTS_ERROR);
   break;
   case 2:
@@ -56,8 +56,8 @@ int main(int argc, char *argv[])
 void show_intro()
 {
  putchar('\n');
- puts("Desexonix 1.8.8");
- puts("Sexonix image extractor by Popov Evgeniy Alekseyevich,2020-2026 years");
+ puts("Desexonix 1.8.9");
+ puts("Sexonix image extractor by Popov Evgeniy Alekseyevich,2020-2027 years");
  puts("This program is distributed under the GNU GENERAL PUBLIC LICENSE (version 2 or later) terms");
 }
 
